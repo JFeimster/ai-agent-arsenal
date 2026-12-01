@@ -1,0 +1,1 @@
+Notion does not support direct multi-file imports. Use the HTML code block as described in notion-embed.md
