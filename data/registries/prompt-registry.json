@@ -1,6 +1,6 @@
 {
   "version": "0.1.0",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "source": "batch-01-repo-control-files",
   "entries": [
     {
@@ -15,6 +15,13 @@
       "name": "The Loan Broker AI Playbook",
       "path": "ai-tools/prompts/loan-broker-ai-playbook/prompts.json",
       "status": "draft",
+      "review": "manual-review"
+    },
+    {
+      "id": "business-funding-ai-prompts",
+      "name": "AI Prompts for Business Funding: 15 Useful Templates",
+      "path": "ai-tools/prompts/business-funding-ai-prompts/prompts.json",
+      "status": "published",
       "review": "manual-review"
     }
   ]
