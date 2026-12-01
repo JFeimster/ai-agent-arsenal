@@ -1,0 +1,3 @@
+# Business Funding AI Prompts
+
+Canonical package v1.0.0; 15 reviewed published templates. Source: https://www.distilledfunding.com/post/ai-prompts-for-business-funding. `approved-article.md` is the exact prompt/context excerpt (outer whitespace trimmed), not the entire article. Source hash locks the extract. Only repeated placeholders in BF-004, BF-006 and the master context were disambiguated; no substantive prompt instructions changed. Zero-variable prompts intentionally consume the business context. Manual workflow is an editorial sequence derived from the published preparation process. No AI execution, approval guarantees or external submissions. No legacy drafts included.
